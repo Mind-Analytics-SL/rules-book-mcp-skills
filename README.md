@@ -1,11 +1,11 @@
 # Mind One Skills for Claude Code
 
-A collection of [Claude Code skills](https://code.claude.com/docs/en/slash-commands) that let you interact with [Mind One](https://getmindapp.io) directly from your AI conversations — browse workspaces, create data structures, import data, and search, all without leaving the chat.
+A collection of [Claude Code skills](https://code.claude.com/docs/en/slash-commands) that let you interact with [Mind One](https://app.rulesbook.io) directly from your AI conversations — browse workspaces, create data structures, import data, and search, all without leaving the chat.
 
 ## Prerequisites
 
 - [Claude Code](https://claude.ai/code) v2.1+ installed
-- Mind One MCP server configured — follow the [Mind One MCP setup guide](https://docs.getmindapp.io/docs/conectividad/mcp/) to connect your account
+- Mind One MCP server configured — follow the [Mind One MCP setup guide](https://app.rulesbook.io/docs/docs/conectividad/mcp/) to connect your account
 
 ## Installation
 

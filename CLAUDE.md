@@ -15,7 +15,7 @@ Colección de **skills de Claude Code** para interactuar con Mind One desde el c
 
 ## Estructura / uso
 - `install.sh` copia las skills a `~/.claude/skills/` (o usar `claude --add-dir <repo>`).
-- Requiere el MCP de Mind One configurado (OAuth/Bearer contra mcp.getmindapp.io).
+- Requiere el MCP de Mind One configurado (OAuth/Bearer contra app.rulesbook.io/mcp).
 - Skills: `/mindone-explore`, `/mindone-search`, `/mindone-create`, etc.
 
 ## Notas
